@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.env.local
+credentials*
+*.log
+.DS_Store
+Thumbs.db
+.venv/
+__pycache__/
+logs/
+models/__pycache__/
+notebooks/
+data/
+artifacts/
